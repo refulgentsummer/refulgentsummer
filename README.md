@@ -4,11 +4,11 @@ A religious leader who builds software with AI agents. Two decades leading congr
 
 ## What I'm building now
 
-**Insitio** (2026, in progress). An illustrated field book of grafting, made as a website: botanical plates and short text, synthesizing the wisdom of a five-day gathering. The plates come from an image-model workflow that judges each pass against a page spec before I pick.
+**Rootstock and Scion** (2026, delivered). An illustrated field book exploring the metaphor of grafting. Delivered to a client to evoke powerful conversation among religious institutions and innovators. Made as a website: botanical plates and short text, synthesizing the wisdom of a five-day gathering. The plates come from an image-model workflow that judges each pass against a page spec.
 
-**Grafting** (October 2026). The site that gathering ran on. Participants answered the day's question by typing or speaking and watched their earlier reflections collect beneath it. Audio transcription, topic tagging, embeddings, and an admin chat on Claude. Next.js and Neon Postgres.
+**Grafting Gathering Digital Experience** (October 2026, delivered). A digital app for async participation in an IRL gathering. Participants answered the day's question by typing or speaking and watched their earlier reflections collect beneath it. Audio transcription, topic tagging, embeddings, and an admin chat on Claude. Next.js and Neon Postgres.
 
-**Unitarian Universalist Funding Program** (2026, launching early 2027). A redesign of a grantmaking program's website, built so staff can edit it themselves. Astro, Tailwind, and Keystatic.
+**Unitarian Universalist Funding Program Website** (2026, launching early 2027). A complete redesign of a grantmaking program's website, built so staff can edit it themselves. Astro, Tailwind, and Keystatic.
 
 **Claude Code skills** (2026). Five working skills that run my practice: a showrunner that coordinates a project across agents, a copyeditor, a prompt editor, an illustration-plate pipeline, and one for LinkedIn posts.
 
